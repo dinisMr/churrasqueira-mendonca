@@ -12,7 +12,7 @@ export const linguas: { codigo: Lingua; rotulo: string; nome: string; caminho: s
 const pt = {
   meta: {
     titulo: (nome: string, local: string, concelho: string) =>
-      `${nome} — Churrasco e take-away em ${local}, ${concelho}`,
+      `${nome} — Churrasco e take-away na ${local}, ${concelho}`,
     descricao: (rua: string, local: string, tel: string) =>
       `Frango no churrasco, entrecosto, choco frito e menus familiares para levar. ${rua}, ${local}. Telefone: ${tel}.`,
     saltar: 'Saltar para o conteúdo',
@@ -36,6 +36,7 @@ const pt = {
     verEmenta: 'Ver ementa',
     encomendar: 'Encomendar',
     takeaway: 'Take-away',
+    desde: (ano: number) => `Desde ${ano}`,
   },
   ementa: {
     sobretitulo: 'Ementa',
@@ -50,22 +51,23 @@ const pt = {
   galeria: { sobretitulo: 'Galeria', titulo: 'Da nossa brasa' },
   sobre: {
     sobretitulo: 'Sobre nós',
-    titulo: (local: string) => `Uma churrasqueira de bairro, em ${local}`,
-    p1: (nome: string, rua: string, zona: string, concelho: string) =>
-      `A ${nome} fica na ${rua}, na zona das ${zona}, concelho do ${concelho}. Aqui encontra comida tradicional portuguesa e churrasco para levar, com os preços afixados ao balcão.`,
-    p2: 'Para esclarecer qualquer dúvida sobre a ementa do dia, o mais simples é telefonar-nos.',
+    titulo: (ano: number) => `Churrasco na Amora desde ${ano}`,
+    p1: (nome: string, rua: string, zona: string, ano: number) =>
+      `A ${nome} está aberta desde ${ano}. Encontra-nos nas ${zona}, na ${rua}.`,
+    p2: 'Fazemos comida portuguesa para levar. Pode escolher o prato e os acompanhamentos à parte, ou levar um menu já completo.',
+    p3: 'Quer saber qual é a sopa ou que sobremesas há hoje? Ligue-nos:',
     destaques: [
       {
-        titulo: 'Churrasco e cozinha portuguesa',
-        texto: 'Frango no churrasco, entrecosto grelhado, salsichas e choco frito.',
+        titulo: 'Grelhados e choco frito',
+        texto: 'Frango inteiro ou meio frango, entrecosto ao peso, salsichas e choco frito à dose.',
       },
       {
-        titulo: 'Take-away',
-        texto: 'Menus familiares e individuais, já com acompanhamentos e bebida, prontos a levar.',
+        titulo: 'Menus completos',
+        texto: 'Já trazem acompanhamento e bebida: 33 cl nos individuais, 1 L nos familiares.',
       },
       {
         titulo: 'Leitão por encomenda',
-        texto: 'Preparado apenas mediante pedido antecipado. Informe-se junto de nós.',
+        texto: 'Só com encomenda antecipada. Informe-se ao balcão ou pelo telefone.',
       },
     ],
   },
@@ -73,7 +75,7 @@ const pt = {
     sobretitulo: 'Contactos e localização',
     titulo: 'Onde estamos',
     telefone: 'Telefone',
-    telefoneTexto: 'Informações e esclarecimentos.',
+    telefoneTexto: 'Para saber os pratos do dia ou tirar dúvidas.',
     telefonar: 'Telefonar agora',
     morada: 'Morada',
     zona: (zona: string) => `Zona das ${zona}`,
@@ -120,6 +122,7 @@ const en: typeof pt = {
     verEmenta: 'See the menu',
     encomendar: 'Order',
     takeaway: 'Takeaway',
+    desde: (ano) => `Since ${ano}`,
   },
   ementa: {
     sobretitulo: 'Menu',
@@ -134,22 +137,23 @@ const en: typeof pt = {
   galeria: { sobretitulo: 'Gallery', titulo: 'From our grill' },
   sobre: {
     sobretitulo: 'About us',
-    titulo: (local) => `A neighbourhood churrasqueira in ${local}`,
-    p1: (nome, rua, zona, concelho) =>
-      `${nome} is at ${rua}, in the ${zona} area, in the municipality of ${concelho}. Here you will find traditional Portuguese food and barbecue to take away, with prices displayed at the counter.`,
-    p2: 'If you have any questions about the menu of the day, the easiest way is to call us.',
+    titulo: (ano) => `Barbecue in Amora since ${ano}`,
+    p1: (nome, rua, zona, ano) =>
+      `${nome} has been open since ${ano}. You will find us in ${zona}, at ${rua}.`,
+    p2: 'We make Portuguese food to take away. Choose a dish and add your own sides, or pick up a complete menu.',
+    p3: 'Want to know today’s soup or desserts? Call us:',
     destaques: [
       {
-        titulo: 'Barbecue and Portuguese cooking',
-        texto: 'Barbecued chicken, grilled pork ribs, sausages and fried cuttlefish.',
+        titulo: 'Grills and fried cuttlefish',
+        texto: 'Whole or half chicken, pork ribs by weight, sausages, and fried cuttlefish by the portion.',
       },
       {
-        titulo: 'Takeaway',
-        texto: 'Family and individual menus, with sides and a drink included, ready to take away.',
+        titulo: 'Complete menus',
+        texto: 'Sides and a drink included: 33 cl with individual menus, 1 L with family menus.',
       },
       {
         titulo: 'Suckling pig to order',
-        texto: 'Prepared only by advance request. Ask us for details.',
+        texto: 'By advance order only. Ask at the counter or by phone.',
       },
     ],
   },
@@ -157,7 +161,7 @@ const en: typeof pt = {
     sobretitulo: 'Contact and location',
     titulo: 'Where to find us',
     telefone: 'Phone',
-    telefoneTexto: 'Information and enquiries.',
+    telefoneTexto: 'For today’s dishes or any questions.',
     telefonar: 'Call now',
     morada: 'Address',
     zona: (zona) => `${zona} area`,

@@ -1,6 +1,7 @@
 ---
 import Icone from './Icone.astro';
 import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
 import { info, moradaLinha1 } from '../lib/catalogo';
 import { capa } from '../lib/fotos';
 import { textos, type Lingua } from '../i18n/textos';
@@ -42,10 +43,10 @@ const t = textos[lingua];
   >
   </div>
 
-  <div class="contentor py-20 md:py-32">
+  <div class="contentor relative py-16 md:py-32">
     <p class="sobretitulo flex items-center gap-3 text-galo">
       <span class="h-px w-8 bg-galo"></span>
-      {info.morada.localidade} · {info.morada.concelho}
+      {info.morada.localidade} · {t.hero.desde(info.ano_fundacao)}
     </p>
 
     <h1 class="mt-5 max-w-3xl text-[2.6rem] leading-[1.05] font-semibold tracking-tight sm:text-6xl md:text-7xl">
@@ -81,5 +82,19 @@ const t = textos[lingua];
         {info.telefone_display}
       </li>
     </ul>
+
+    {
+      /* Sem fotografia de capa, o logótipo ocupa o lado direito em ecrãs largos. */
+      !capa && (
+        <Image
+          src={logo}
+          alt=""
+          width={208}
+          height={208}
+          loading="eager"
+          class="absolute top-1/2 right-8 hidden h-52 w-52 -translate-y-1/2 rounded-full ring-1 ring-galo/40 lg:block"
+        />
+      )
+    }
   </div>
 </section>

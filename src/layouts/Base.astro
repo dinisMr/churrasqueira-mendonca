@@ -42,6 +42,7 @@ const jsonLd = {
   '@type': 'Restaurant',
   name: info.nome,
   ...(urlCanonico ? { url: urlCanonico, '@id': `${urlCanonico}#restaurante` } : {}),
+  foundingDate: String(info.ano_fundacao),
   telephone: info.telefone_e164,
   servesCuisine: t.meta.cozinha,
   address: {

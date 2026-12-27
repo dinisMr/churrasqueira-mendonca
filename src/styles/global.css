@@ -81,6 +81,31 @@
     text-transform: uppercase;
   }
 
+  /* Em fundo claro o dourado não se lê: texto escuro com traço dourado. */
+  .sobretitulo-claro {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--color-tinta);
+  }
+  .sobretitulo-claro::before {
+    content: '';
+    width: 2rem;
+    height: 3px;
+    border-radius: 2px;
+    background-color: var(--color-galo);
+  }
+
+  /* A última linha da lista não leva risco por baixo. */
+  .lista-ementa > li:last-child {
+    border-bottom: 0;
+  }
+  @media (min-width: 768px) {
+    .lista-ementa > li:nth-last-child(2):nth-child(odd) {
+      border-bottom: 0;
+    }
+  }
+
   .botao {
     display: inline-flex;
     align-items: center;

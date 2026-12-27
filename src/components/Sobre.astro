@@ -1,6 +1,6 @@
 ---
 import Icone from './Icone.astro';
-import { info } from '../lib/catalogo';
+import { info, telHref } from '../lib/catalogo';
 import { textos, type Lingua } from '../i18n/textos';
 
 interface Props {
@@ -9,7 +9,7 @@ interface Props {
 const { lingua } = Astro.props;
 const t = textos[lingua];
 
-// Apenas factos confirmados no material fornecido — sem história inventada.
+// Apenas factos confirmados (preçário e páginas da própria casa) — sem história inventada.
 const destaques = [{ icone: 'chama' as const }, { icone: 'saco' as const }, { icone: 'relogio' as const }];
 ---
 
@@ -18,13 +18,20 @@ const destaques = [{ icone: 'chama' as const }, { icone: 'saco' as const }, { ic
     <div>
       <p class="sobretitulo text-galo">{t.sobre.sobretitulo}</p>
       <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
-        {t.sobre.titulo(info.morada.localidade)}
+        {t.sobre.titulo(info.ano_fundacao)}
       </h2>
       <p class="mt-6 text-lg text-creme/85">
-        {t.sobre.p1(info.nome, info.morada.rua, info.morada.zona, info.morada.concelho)}
+        {t.sobre.p1(info.nome, info.morada.rua, info.morada.zona, info.ano_fundacao)}
       </p>
       <p class="mt-4 text-creme/85">
         {t.sobre.p2}
+      </p>
+      <p class="mt-4 text-creme/85">
+        {t.sobre.p3}{' '}
+        <a
+          href={telHref}
+          class="font-semibold whitespace-nowrap text-creme underline decoration-galo decoration-2 underline-offset-4 hover:text-galo"
+        >{info.telefone_display}</a>
       </p>
     </div>
 

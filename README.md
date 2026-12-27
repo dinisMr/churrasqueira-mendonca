@@ -78,6 +78,7 @@ Em **`src/data/estabelecimento.json`**:
   (`"HH:MM"`). Deixar ambos vazios (`""`) mostra "Encerrado". Com
   `"confirmado": false` o site volta a mostrar "Consulte-nos pelo telefone".
 
+- `ano_fundacao`: ano mostrado na capa e em "Sobre nós" ("Desde 1972").
 - `pagamentos`: lista mostrada em "Pagamento na loja" (lista vazia esconde o bloco).
 - `plataformas_entrega.mostrar`: `false` esconde as ligações Uber Eats/Glovo.
 - `url_site`: endereço final do site (ex.: `https://www.exemplo.pt`). Preencher
