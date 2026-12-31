@@ -90,9 +90,12 @@ Em **`src/data/estabelecimento.json`**:
 Coloque as imagens em `src/assets/fotos/`:
 
 - `capa.jpg` passa a ser o fundo da página inicial.
+- `destaque.jpg` aparece inteira ao lado do título da capa.
+- `menus/`: fotografias dos cartões de menus; o nome do ficheiro vai no campo
+  `foto` do produto em `catalogo.json`.
 - As restantes aparecem na secção "Galeria", por ordem alfabética do nome.
 - O texto alternativo de cada uma define-se em `src/data/fotos.json`
-  (`{ "01-frango.jpg": "Frangos a assar na brasa" }`).
+  (`{ "01-frango.jpg": { "pt": "Frango assado", "en": "Barbecued chicken" } }`).
 
 Sem fotografias na pasta, a galeria não aparece e a capa usa o fundo decorativo.
 

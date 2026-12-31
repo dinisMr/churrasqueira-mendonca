@@ -24,6 +24,8 @@ export interface Produto {
   preco_alternativo_foto_eur: number | null;
   /** Opcional: `false` esconde o produto do site sem o apagar do ficheiro. */
   visivel?: boolean;
+  /** Opcional: ficheiro em src/assets/fotos/menus/, mostrado nos cartões. */
+  foto?: string;
 }
 
 export interface Categoria {

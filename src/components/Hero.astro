@@ -1,9 +1,8 @@
 ---
 import Icone from './Icone.astro';
 import { Image } from 'astro:assets';
-import logo from '../assets/logo.png';
 import { info, moradaLinha1 } from '../lib/catalogo';
-import { capa } from '../lib/fotos';
+import { capa, destaque } from '../lib/fotos';
 import { textos, type Lingua } from '../i18n/textos';
 
 interface Props {
@@ -43,13 +42,16 @@ const t = textos[lingua];
   >
   </div>
 
-  <div class="contentor relative py-16 md:py-32">
+  <div
+    class:list={['contentor py-14 md:py-24', destaque && 'grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-14']}
+  >
+    <div>
     <p class="sobretitulo flex items-center gap-3 text-galo">
       <span class="h-px w-8 bg-galo"></span>
       {info.morada.localidade} · {t.hero.desde(info.ano_fundacao)}
     </p>
 
-    <h1 class="mt-5 max-w-3xl text-[2.6rem] leading-[1.05] font-semibold tracking-tight sm:text-6xl md:text-7xl">
+    <h1 class="mt-5 max-w-3xl text-[2.6rem] leading-[1.05] font-semibold tracking-tight sm:text-6xl xl:text-7xl">
       {t.hero.tituloA} <span class="text-galo">{t.hero.tituloB}</span>
     </h1>
 
@@ -82,17 +84,20 @@ const t = textos[lingua];
         {info.telefone_display}
       </li>
     </ul>
+    </div>
 
     {
-      /* Sem fotografia de capa, o logótipo ocupa o lado direito em ecrãs largos. */
-      !capa && (
+      /* Fotografia inteira, sem cortes (src/assets/fotos/destaque.*). */
+      destaque && (
         <Image
-          src={logo}
-          alt=""
-          width={208}
-          height={208}
+          src={destaque.imagem}
+          alt={destaque.alt[lingua]}
+          widths={[400, 640, 960, 1280]}
+          sizes="(min-width: 1152px) 500px, (min-width: 1024px) 45vw, 100vw"
           loading="eager"
-          class="absolute top-1/2 right-8 hidden h-52 w-52 -translate-y-1/2 rounded-full ring-1 ring-galo/40 lg:block"
+          fetchpriority="high"
+          decoding="sync"
+          class="aspect-[5/4] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/15"
         />
       )
     }

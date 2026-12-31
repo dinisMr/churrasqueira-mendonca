@@ -1,1 +1,12 @@
-{}
+{
+  "destaque.jpg": {
+    "pt": "Frango assado, salsichas, entrecosto e choco frito numa tábua de madeira",
+    "en": "Barbecued chicken, sausages, pork ribs and fried cuttlefish on a wooden board"
+  },
+  "01-frango-assado.jpg": { "pt": "Meio frango assado", "en": "Half a barbecued chicken" },
+  "02-salsichas.jpg": { "pt": "Salsichas grelhadas", "en": "Grilled sausages" },
+  "03-salada-de-polvo.jpg": { "pt": "Salada de polvo", "en": "Octopus salad" },
+  "04-batatas-fritas.jpg": { "pt": "Batatas fritas", "en": "Chips" },
+  "05-feijao-preto.jpg": { "pt": "Feijão preto", "en": "Black beans" },
+  "06-mousse-de-oreo.jpg": { "pt": "Mousse de Oreo", "en": "Oreo mousse" }
+}

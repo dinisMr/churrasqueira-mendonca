@@ -11,7 +11,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "familiar-frango.jpg"
   },
   {
     "id": "p002",
@@ -25,7 +26,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "familiar-entrecosto.jpg"
   },
   {
     "id": "p003",
@@ -39,7 +41,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "familiar-choco-frito.jpg"
   },
   {
     "id": "p004",
@@ -53,7 +56,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "familiar-salsichas.jpg"
   },
   {
     "id": "p005",
@@ -67,7 +71,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "singular-frango.jpg"
   },
   {
     "id": "p006",
@@ -81,7 +86,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "singular-entrecosto.jpg"
   },
   {
     "id": "p007",
@@ -95,7 +101,8 @@
     "fonte_fotografia": "foto_03_menus.jpeg",
     "estado_verificacao": "confirmado",
     "notas": "",
-    "preco_alternativo_foto_eur": null
+    "preco_alternativo_foto_eur": null,
+    "foto": "singular-salsichas.jpg"
   },
   {
     "id": "p008",

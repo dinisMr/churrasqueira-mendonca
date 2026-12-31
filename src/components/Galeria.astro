@@ -21,15 +21,12 @@ const t = textos[lingua];
             <li class="overflow-hidden rounded-2xl bg-linha">
               <Image
                 src={f.imagem}
-                alt={f.alt}
+                alt={f.alt[lingua]}
                 widths={[320, 480, 720]}
                 sizes="(min-width: 1152px) 368px, (min-width: 768px) 33vw, 50vw"
-                width={720}
-                height={720}
-                fit="cover"
                 loading="lazy"
                 decoding="async"
-                class="aspect-square h-full w-full object-cover"
+                class="aspect-[5/4] h-full w-full object-cover"
               />
             </li>
           ))}

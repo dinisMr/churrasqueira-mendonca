@@ -48,7 +48,7 @@ const pt = {
     notaSobConsulta: 'indica artigos cujo valor é confirmado ao balcão.',
     sacos: 'Sacos',
   },
-  galeria: { sobretitulo: 'Galeria', titulo: 'Da nossa brasa' },
+  galeria: { sobretitulo: 'Galeria', titulo: 'Os nossos pratos' },
   sobre: {
     sobretitulo: 'Sobre nós',
     titulo: (ano: number) => `Churrasco na Amora desde ${ano}`,
@@ -134,7 +134,7 @@ const en: typeof pt = {
     notaSobConsulta: 'marks items whose price is confirmed at the counter.',
     sacos: 'Bags',
   },
-  galeria: { sobretitulo: 'Gallery', titulo: 'From our grill' },
+  galeria: { sobretitulo: 'Gallery', titulo: 'Our dishes' },
   sobre: {
     sobretitulo: 'About us',
     titulo: (ano) => `Barbecue in Amora since ${ano}`,

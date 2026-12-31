@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import { fotoMenu } from '../lib/fotos';
 import {
   ementa,
   embalagens,
@@ -86,8 +88,19 @@ function preco(p: Produto) {
             <ul class:list={['mt-6 grid gap-4 sm:grid-cols-2', c.produtos.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4']}>
               {c.produtos.map((p) => {
                 const v = preco(p);
+                const foto = fotoMenu(p.foto);
                 return (
-                  <li class="madeira flex flex-col rounded-2xl p-5 text-creme shadow-sm">
+                  <li class="madeira flex flex-col overflow-hidden rounded-2xl p-5 text-creme shadow-sm">
+                    {foto && (
+                      <Image
+                        src={foto}
+                        alt=""
+                        widths={[360, 560, 800]}
+                        sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 100vw"
+                        loading="lazy"
+                        class="-mx-5 -mt-5 mb-5 aspect-[5/4] w-[calc(100%+2.5rem)] max-w-none object-cover"
+                      />
+                    )}
                     <h4 class="font-display text-xl leading-snug font-semibold">{nomeProduto(p, lingua)}</h4>
                     {descricaoProduto(p, lingua) && (
                       <p class="mt-2 flex-1 text-sm text-creme/80">{descricaoProduto(p, lingua)}</p>
